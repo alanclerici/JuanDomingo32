@@ -1,0 +1,6 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C3","10u","C_0805_2012Metric",15.638000,38.313000,-90.000000,bottom
+"C5","10u","C_0805_2012Metric",15.638000,33.628000,90.000000,bottom
+"J1","Conn_01x19_Pin","PinHeader_1x19_P2.54mm_Vertical",1.778000,47.488000,180.000000,bottom
+"J3","Conn_01x19_Pin","PinHeader_1x19_P2.54mm_Vertical",19.558000,47.488000,180.000000,bottom
+"U2","NCP1117-3.3_SOT223","SOT-223-3_TabPin2",10.738000,36.113000,-90.000000,bottom
